@@ -1,1 +1,1 @@
-Welcome to the cocksearcher-client wiki!
+COCKSEARCHER의 Wiki Page입니다.
