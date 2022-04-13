@@ -1,1 +1,1 @@
-COCKSEARCHER의 Wiki Page입니다.
+COCKSEARCHER의 wiki page입니다.
